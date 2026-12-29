@@ -5,7 +5,12 @@
   <img src="assets/hero-light.svg" width="720" alt="João Gabriel. Desenvolvedor GIS. Globo de pontos girando, com Assis, SP em destaque.">
 </picture>
 
-<br><br><br>
+<br><br>
+
+**Transformo dados geográficos em software.**<br>
+Mapas, APIs e aplicações web, direto de Assis, SP.
+
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
